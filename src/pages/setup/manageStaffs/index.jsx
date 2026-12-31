@@ -71,6 +71,7 @@ const GROUP_LABELS = {
   setup: "সেটআপ",
   billing: "বিলিং",
   indoorPatient: "ভর্তি রোগী (ইনডোর)",
+  bloodBank: "Blood Bank"
 };
 
 // All groups now use the same primary blue – no more per-module color.

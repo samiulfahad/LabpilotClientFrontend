@@ -63,6 +63,7 @@ import ExpenseReport from "./pages/dailyReports/expenseReport";
 import DiscountReport from "./pages/dailyReports/discountReport";
 import ManageTestConfig from "./pages/setup/manageTestConfig";
 import ReportDemoView from "./pages/reportDownload/ReportDemoView";
+import BloodBank from "./pages/bloodBank";
 
 // ─── Route Wrapper for Protected Pages ──────────────────────────────────────
 const ProtectedRoutes = () => {
@@ -184,7 +185,7 @@ function App() {
           <Route path="/report" element={<Report />} />
           <Route path="/report-upload" element={<ReportUpload />} />
           <Route path="/report-download" element={<ReportDownload />} />
-          <Route path="/demo-report-view" element={<ReportDemoView/> } />
+          <Route path="/demo-report-view" element={<ReportDemoView />} />
         </Route>
 
         {/* Set up — module: setup (manage-staffs is admin-only, ungated here
@@ -213,6 +214,9 @@ function App() {
         <Route path="/account" element={<Account />} />
         <Route path="/my-activity" element={<MyActivity />} />
 
+        {/* Blood Bank */}
+        <Route path="/blood-bank" element={<BloodBank />} />
+        
         {/* Billing — module: billing (single component) */}
         <Route element={<RequireModules modules={["billing"]} />}>
           <Route path="/billing" element={<Billing />} />
